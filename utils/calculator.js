@@ -7,3 +7,4 @@ console.log("this is substract file");
 console.log("substraction calculator");
 
 console.log("this is power file");
+console.log("this is multiplication file");
