@@ -6,5 +6,4 @@ if (typeof window === 'undefined') {
 
 console.log("substract file");
 console.log("substraction");
-console.log("this is power file main");
-
+console.log("power file");
